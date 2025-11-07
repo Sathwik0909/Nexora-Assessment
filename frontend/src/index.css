@@ -1,0 +1,17 @@
+@import "tailwindcss/preflight";
+@import "tailwindcss";
+@import "tailwindcss/utilities";
+
+body {
+  background: #f2f4f7;
+  color: #111;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.btn {
+  @apply bg-blue-600 text-white font-medium px-5 py-2 rounded-lg hover:bg-blue-700 transition disabled:opacity-50;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-sm hover:shadow-md transition p-4;
+}
